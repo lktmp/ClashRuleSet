@@ -11,7 +11,9 @@
 # TOTAL: 2265
 payload:
 #kekeyingshi
-
+  - DOMAIN-KEYWORD,vlogic
+  - DOMAIN-KEYWORD,vcache
+  - IP-CIDR,43.248.103.33/32
 #other
   - DOMAIN-KEYWORD,abematv.akamaized.net
   - DOMAIN-KEYWORD,anthropic
